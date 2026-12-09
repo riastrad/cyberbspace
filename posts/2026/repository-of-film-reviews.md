@@ -10,7 +10,7 @@ tags:
 permalink: /notes/{{ page.date | dateYear }}/{{ title | slugify }}/index.html
 ---
 
-The New York Times has reached [an agreement to aquire Letterboxd](https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html). If you hadn't heard the news, I'm sorry to be the one to break it to you. 
+The New York Times has reached [an agreement to acquire Letterboxd](https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html). If you hadn't heard the news, I'm sorry to be the one to break it to you.
 
 Listen, Pony Boy. I know nothing gold can stay. And I sincerely hope that the people who built Letterboxd get their due once all the checks have cleared. It's possible nothing will change, but my enthusiasm for their scrappy little social site is weaker because of this acquisition.
 
@@ -161,7 +161,7 @@ This one is a bit uneven triptych. The first story is a nearly perfect example o
 
 Unfortunately the second and third fell a bit flat for me, the second being the weakest and the third only saving itself with the sublime irony of its ending. 
 
-There was a small gesture to try and link everything together with a close up of a monogrammed shirt during a brief scene while final credits rolled. Alas and alack, it felt more like a half-hearted nod than any kind of masterstroke.
+There was a small gesture to try and link everything together with a close up of a monogrammed shirt during a brief scene while final credits rolled. Alas and alack, it felt more like a halfhearted nod than any kind of masterstroke.
 
 **Mussolini: Son of the Century (2024)**
 ⭑⭑⭑½ <small>Watched 20 Nov 2025</small>
@@ -228,7 +228,7 @@ Was not expecting this to be a Palantir documentary, but here we are.
 Something good here, but it’s diluted and obscured by:
 
 - overly frenetic editing choices in act I that aren’t maintained throughout
-- random free association b-roll spliced in during certain sequences that make make me wonder if boyle hasn’t been watching too many YouTube video essays
+- random free association b-roll spliced in during certain sequences that make make me wonder if Boyle hasn’t been watching too many YouTube video essays
 - a tonal swerve in the final 10 min to set up the next film that definitely could have been left out without detracting from either film’s story (as far as I can tell)
 
 **28 Years Later: The Bone Temple (2026)**

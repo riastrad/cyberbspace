@@ -23,6 +23,15 @@
     margin: 0.5em;
 }
 
+.footnote-ref a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+.footnote-ref a:hover {
+    color: #000;
+}
+
 audio {
     width: 50%;
 }

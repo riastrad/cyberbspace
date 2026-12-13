@@ -111,6 +111,10 @@ a.button-primary:hover {
     cursor: default;
 }
 
+a.button:hover {
+    text-decoration: none;
+}
+
 blockquote {
     border: 2px dashed #000;
     padding-left: 1em;

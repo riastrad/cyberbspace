@@ -1,11 +1,20 @@
 [
     {
+        "title": "Exophony",
+        "author": "Yoko Tawada",
+        "isbn": 9780811237871,
+        "started": "2026-12-21",
+        "pages": 165,
+        "current_page": 16,
+        "link": "https://www.ndbooks.com/book/exophony/"
+    },
+    {
         "title": "Woodcutters",
         "author": "Thomas Bernhard",
         "isbn": 9780571349999,
         "started": "2026-12-12",
         "pages": 186,
-        "current_page": 82,
+        "current_page": 83,
         "link": "https://en.wikipedia.org/wiki/Woodcutters_(novel)"
     }
 ]
